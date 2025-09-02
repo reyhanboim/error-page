@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>400 – Bad Request</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600;700&display=swap');
+
+    body {
+      margin: 0;
+      font-family: 'Quicksand', sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background: linear-gradient(135deg, #1a1a2e, #16213e, #0f3460);
+      color: #2f3542;
+    }
+
+    .container {
+      text-align: center;
+      background: #fff;
+      padding: 50px 40px;
+      border-radius: 20px;
+      box-shadow: 0 15px 40px rgba(0,0,0,0.6);
+      animation: fadeIn 1.2s ease-in-out;
+      max-width: 500px;
+    }
+
+    .illustration {
+      width: 180px;
+      margin: 0 auto 20px;
+      animation: float 3s ease-in-out infinite;
+    }
+
+    h1 {
+      font-size: 5rem;
+      margin: 10px 0;
+      font-weight: 700;
+      color: #ff4757;
+      text-shadow: 0 0 10px rgba(255, 71, 87, 0.3);
+    }
+
+    h2 {
+      font-size: 1.8rem;
+      margin-bottom: 15px;
+      color: #2f3542;
+    }
+
+    p {
+      font-size: 1rem;
+      margin-bottom: 0;
+      color: #57606f;
+    }
+
+    @keyframes fadeIn {
+      from {opacity: 0; transform: translateY(20px);}
+      to {opacity: 1; transform: translateY(0);}
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-12px); }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="illustration">
+      <!-- SVG ikon error -->
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+        <circle cx="32" cy="32" r="30" stroke="#ff6b6b" stroke-width="4" fill="rgba(255,107,107,0.1)"/>
+        <line x1="22" y1="22" x2="42" y2="42" stroke="#ff6b6b" stroke-width="4" stroke-linecap="round"/>
+        <line x1="42" y1="22" x2="22" y2="42" stroke="#ff6b6b" stroke-width="4" stroke-linecap="round"/>
+      </svg>
+    </div>
+    <h1>400</h1>
+    <h2>Bad Request</h2>
+    <p>Permintaan yang kamu kirim tidak valid. Silakan periksa kembali format atau data yang dikirim</p>
+  </div>
+</body>
+</html>
